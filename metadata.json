@@ -1,0 +1,6 @@
+{
+  "name": "Cadence — Studio de Concentration",
+  "description": "Espace de concentration avec minuteur Pomodoro, gestion de tâches de session et mixeur d'ambiance sonore.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
